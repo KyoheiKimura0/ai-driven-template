@@ -1,0 +1,82 @@
+# .claudeignore - Claude Codeが読み込まないファイル・ディレクトリ
+# Claude Codeのコンテキストから除外するファイルを指定
+
+# 依存関係・ビルド成果物
+node_modules/
+vendor/
+.next/
+dist/
+build/
+out/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# ログファイル
+*.log
+logs/
+
+# 環境変数（セキュリティ上重要）
+.env
+.env.local
+.env.*.local
+.env.production
+
+# データベースファイル
+*.db
+*.sqlite
+*.sqlite3
+
+# テストカバレッジ
+coverage/
+.coverage
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+
+# IDEの設定（プロジェクト固有のものは除く）
+.vscode/launch.json
+.vscode/tasks.json
+.idea/workspace.xml
+.idea/tasks.xml
+
+# OS固有
+.DS_Store
+Thumbs.db
+
+# Git
+.git/
+
+# Docker関連（大きなファイル）
+*.tar
+*.tar.gz
+
+# ビルドキャッシュ
+.cache/
+.parcel-cache/
+.turbo/
+
+# 一時ファイル
+*.tmp
+*.temp
+tmp/
+temp/
+
+# バイナリファイル
+*.exe
+*.dll
+*.so
+*.dylib
+
+# 画像・動画（必要に応じてコメントアウト）
+# *.png
+# *.jpg
+# *.jpeg
+# *.gif
+# *.mp4
+# *.mov
+
+# ドキュメント生成物（必要に応じて）
+# public/
+# static/

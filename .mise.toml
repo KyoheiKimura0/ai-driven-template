@@ -1,0 +1,20 @@
+# mise設定ファイル - ツールバージョン管理
+# https://mise.jdx.dev/
+
+[tools]
+# Node.js - フロントエンド用
+node = "20"
+
+# Go - バックエンド用
+go = "1.21"
+
+# Python - バックエンド用
+python = "3.11"
+
+# pnpmを自動的に有効化
+"npm:pnpm" = "latest"
+
+# [env]
+# 共通環境変数（必要に応じて追加）
+# PATHに追加するディレクトリ
+# _.file = ".env"
